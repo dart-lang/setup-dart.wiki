@@ -14,6 +14,8 @@ by having someone use the new version using a commit tag, e.g.:<br>
 1. Use [the GitHub flow][] for creating a new release with a release tag (e.g. `v1.3`)
 
 1. Move the `v1` tag to point to the latest `v1.x` release as per the [GitHub guidance][]
+  * Find the commit tag: `git log --pretty=oneline`
+  * Move the v1 tag it: `git tag -f v1 [commit tag]`
 
 [the GitHub flow]: https://docs.github.com/en/actions/creating-actions/publishing-actions-in-github-marketplace#publishing-an-action
 [GitHub guidance]: https://docs.github.com/en/actions/creating-actions/about-custom-actions#using-tags-for-release-management
