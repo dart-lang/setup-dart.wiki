@@ -20,6 +20,9 @@ by having someone use the new version using a commit tag, e.g.:<br>
 1. Move the `v1` tag to point to the latest `v1.x` release as per the [GitHub guidance][]
   * Find the commit tag: `git log --pretty=oneline`
   * Move the v1 tag it: `git tag -f v1 [commit tag]`
+  * Validate everything went as planned: `git show v1`
+  * Push the tag to the origin repo: `git push -f origin v1`
+  * Validate the new repo tag: `git ls-remote --tags git@github.com:dart-lang/setup-dart.git v1`
 
 [the GitHub flow]: https://docs.github.com/en/actions/creating-actions/publishing-actions-in-github-marketplace#publishing-an-action
 [GitHub guidance]: https://docs.github.com/en/actions/creating-actions/about-custom-actions#using-tags-for-release-management
