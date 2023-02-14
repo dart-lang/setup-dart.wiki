@@ -17,7 +17,7 @@ by having someone use the new version using a commit tag, e.g.:<br>
   * Towards the bottom of the page, click the 'Choose a tag' box and then enter a tag (e.g. `v1.3.0`)
   * In the release notes field below, paste in the relevant text from the changelog
 
-1. Move the `v1` tag to point to the latest `v1.x` release as per the [GitHub guidance][]
+1. Move the `v1` tag to point to the latest `v1.x.y` release as per the [GitHub guidance][]
   * Find the commit tag: `git log --pretty=oneline`
   * Move the v1 tag it: `git tag -f v1 [commit tag]`
   * Validate everything went as planned: `git show v1`
