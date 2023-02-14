@@ -11,10 +11,10 @@ Follow these steps to publish a new version:
 by having someone use the new version using a commit tag, e.g.:<br>
 `- uses: dart-lang/setup-dart@9a04e6d73cca37bd455e0608d7e5092f881fd603`
 
-1. Use [the GitHub flow][] for creating a new release with a release tag (e.g. `v1.3`):
+1. Use [the GitHub flow][] for creating a new release with a release tag (e.g. `v1.3.0`):
   * Navigate to https://github.com/dart-lang/setup-dart/releases
   * Click 'Draft a new release'
-  * Towards the bottom of the page, click the 'Choose a tag' box and then enter a tag (e.g. `v1.3`)
+  * Towards the bottom of the page, click the 'Choose a tag' box and then enter a tag (e.g. `v1.3.0`)
   * In the release notes field below, paste in the relevant text from the changelog
 
 1. Move the `v1` tag to point to the latest `v1.x` release as per the [GitHub guidance][]
